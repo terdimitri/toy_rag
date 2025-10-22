@@ -1,0 +1,8 @@
+numpy
+torch
+transformers
+datasets
+evaluate
+tqdm
+faiss-cpu
+sentence-transformers
